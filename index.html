@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My Profile</title>
+        <style>
+        .foto-profil {
+    width: 150px;       /* Mengatur lebar foto */
+    height: 150px;      /* Mengatur tinggi foto agar sama (persegi) */
+    object-fit: cover;  /* KUNCI: Memotong foto otomatis agar TIDAK GEPENG */}
+</style>
+    </head>
+    <body>
+        <center>
+            <h1><b>Hiii, this is my profile!!</b></h1>
+            <p>This is a simple profile page.</p>
+        </center>
+
+        <p>My name is Raditya Musyaffa Urdha,<br> you can call me <i>Raditya</i> or <i>Radit</i>, or what do you like to call me?</p>
+        <img src="foto-ganteng.jpg" alt="Foto dari folder download" class="foto-profil" />
+        <h6><i>lebih ganteng dari charles leclerc</i></h6>
+        <hr>
+        <ul>
+            <li>I am a Software Engineering (RPL)<br>student at SMK Muhammadiyah 1 Yogyakarta.</li>
+            <li>I am 16 years old, born on January 21, 2009.</li>
+            <li>I’m currently expanding my knowledge in Python, HTML, CSS, and C++.</li>
+            <li><b> Small Achievements</b> from me:</li>
+            <ul>
+                <li>Tahfidz Scholarship Awardee: Received a Rp3.5 Million scholarship from the Tahfidz Program at SMK Muhammadiyah 1 Yogyakarta.</li>
+            </ul>
+            <li>Educational Background:</li>
+            <table border="1">
+                <tr>
+                    <th>Year</th>
+                    <th>School</th>
+                    <th>Major</th>
+                </tr>
+                <tr>
+                    <td>2015-2016</td>
+                    <td>TK Khalifah</td>
+                    <td><center>-</center></td>
+                </tr>
+                <tr>
+                    <td>2016-2022</td>
+                    <td>SD Min 1 Yogyakarta</td>
+                    <td><center>-</center></td>
+                </tr>
+                <tr>
+                    <td>2022-2025</td>
+                    <td>SMP Muhammadiyah 1 Yogyakarta</td>
+                    <td><center>-</center></td>
+                </tr>
+                <tr>
+                    <td>2025-Present</td>
+                    <td>SMK Muhammadiyah 1 Yogyakarta</td>
+                    <td><center>Software Engineering (RPL)</center></td>
+                </tr>
+                <tr>
+                    <td>2027-End</td>
+                    <td>Universitas Gadjah Mada<br>atau universitas lain yang relevan</td>
+                    <td><center>Yang berhubungan dengan teknik informatika</center></td>
+                </tr>
+            </table>
+        </ul>
+            <hr>
+        <p>How to reach me!!:</p>
+        <ul>
+            <li>Instagram: <a href="https://www.instagram.com/radityaurrd" target="_blank">radityaurrd</a></li>
+            <li>Email: <a href="mailto:radhityaurdha@gmail.com">radhityaurdha@gmail.com</a></li>
+            <li>Github: <a href="https://github.com/radityamusyaffaurdha" target="_blank">radityamusyaffaurdha</a></li>
+            <br>
+            <form action="mailto:radhityaurdha@gmail.com" method="post" enctype="text/plain">
+    <fieldset>
+        <legend>Send Message At My Email!</legend>
+        <label for="nama">Your Name:</label><br>
+        <input type="text" id="nama" name="nama" required><br><br>
+        
+        <label for="pesan">Message for Me:</label><br>
+        <textarea id="pesan" name="pesan" rows="4" cols="30" required></textarea><br><br>
+        
+        <input type="submit" value="Kirim Pesan">
+    </fieldset>
+</form>
+        </ul>
+    </body>
+</html>
